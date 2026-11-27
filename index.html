@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hosting Company Landing</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Poppins:wght@500;600&family=Rubik:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <div class="header__inner">
+      <a href="#" class="logo">Hosting Company Landing</a>
+      <nav class="nav">
+        <a href="#">Contact</a>
+        <a href="#">Pricing</a>
+        <a href="#">About</a>
+        <a href="#">Services</a>
+        <a href="#">Blog</a>
+        <a href="#">Service</a>
+        <a href="#">Home</a>
+        <a href="#" class="active">Landing</a>
+        <a href="#" class="cart" aria-label="Cart">
+          <svg width="20" height="18" viewBox="0 0 24 22" fill="currentColor"><path d="M0 1.5h4l3.2 13h12.3L23 5H6.3L5.7 2.5"/><path d="M6.6 4h16.4l-3 9.5H8.9z"/><circle cx="9.5" cy="18.5" r="2"/><circle cx="18" cy="18.5" r="2"/></svg>
+        </a>
+      </nav>
+      <button class="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="container hero__inner">
+      <div class="hero__text slide-up">
+        <h1>Premium Hosting Services</h1>
+        <p>Donec sollicitudin molestie malesuada. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae donec velit neque</p>
+        <a href="#" class="btn btn--dark">Get Web Hosting</a>
+      </div>
+      <div class="hero__img slide-left">
+        <svg viewBox="0 0 640 600" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="hb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a3fd8"/><stop offset="1" stop-color="#1a1f9e"/></linearGradient>
+            <linearGradient id="hg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e6f2ff" stop-opacity=".9"/><stop offset="1" stop-color="#9cc8ff" stop-opacity=".7"/></linearGradient>
+          </defs>
+          <path d="M630 0 C 470 20, 380 120, 330 280 C 290 400, 160 380, 110 600 L 630 600 Z" fill="url(#hb)"/>
+          <g>
+            <rect x="380" y="100" width="320" height="500" fill="#0d1160"/>
+            <g id="unit">
+              <rect x="390" y="100" width="130" height="80" rx="4" fill="#3d47d6"/>
+              <rect x="520" y="100" width="95" height="80" rx="4" fill="#2e37b9"/>
+              <rect x="410" y="122" width="16" height="6" fill="#8b95ff"/><rect x="438" y="122" width="16" height="6" fill="#8b95ff"/><rect x="466" y="122" width="16" height="6" fill="#8b95ff"/>
+              <rect x="410" y="148" width="16" height="6" fill="#8b95ff"/><rect x="438" y="148" width="16" height="6" fill="#8b95ff"/><rect x="466" y="148" width="16" height="6" fill="#8b95ff"/>
+              <circle cx="542" cy="126" r="4" fill="#4ea3ff"/><circle cx="566" cy="126" r="4" fill="#4ea3ff"/><circle cx="590" cy="126" r="4" fill="#4ea3ff"/>
+              <circle cx="542" cy="152" r="4" fill="#3ee08a"/><circle cx="566" cy="152" r="4" fill="#3ee08a"/><circle cx="590" cy="152" r="4" fill="#3ee08a"/>
+              <g fill="#05084a"><rect x="630" y="112" width="5" height="56"/><rect x="642" y="112" width="5" height="56"/><rect x="654" y="112" width="5" height="56"/><rect x="666" y="112" width="5" height="56"/><rect x="678" y="112" width="5" height="56"/></g>
+              <path d="M700 120 h8 v60 h-8" stroke="#3ee08a" stroke-width="3" fill="none"/>
+            </g>
+            <use href="#unit" y="90"/>
+            <use href="#unit" y="180"/>
+            <use href="#unit" y="270"/>
+            <use href="#unit" y="360"/>
+          </g>
+          <!-- browser window -->
+          <g opacity=".95">
+            <rect x="170" y="275" width="300" height="190" rx="8" fill="url(#hg)"/>
+            <circle cx="188" cy="290" r="4" fill="#fff"/><circle cx="202" cy="290" r="4" fill="#fff"/><circle cx="216" cy="290" r="4" fill="#fff"/>
+            <circle cx="230" cy="380" r="38" fill="#3dbfa0" opacity=".8"/>
+            <path d="M212 380 l14 14 l30 -30" stroke="#e6fff6" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            <rect x="300" y="318" width="40" height="130" fill="#fff" opacity=".8"/>
+            <rect x="360" y="380" width="40" height="68" fill="#fff" opacity=".8"/>
+          </g>
+          <path d="M260 410 h330 l-20 200 h-320 z" fill="#dff0ff" opacity=".9"/>
+        </svg>
+      </div>
+    </div>
+    <svg class="wave wave--bottom" viewBox="0 0 1440 120" preserveAspectRatio="none">
+      <path d="M0 50 C 200 110, 380 10, 560 70 C 620 90, 640 110, 660 120 L 0 120 Z" fill="#eaf2ff"/>
+      <path d="M0 70 C 200 120, 360 40, 520 85 C 570 100, 600 112, 620 120 L 0 120 Z" fill="#fff"/>
+      <path d="M1440 40 C 1300 10, 1250 80, 1180 120 L 1440 120 Z" fill="#fff"/>
+    </svg>
+  </section>
+
+  <!-- ===== DOMAINS ===== -->
+  <section class="domains">
+    <div class="container domains__inner">
+      <div class="domain"><span class="dot">.</span>com <small>$8.99/yr</small></div>
+      <div class="domain"><span class="dot">.</span>net <small>$8.99/yr</small></div>
+      <div class="domain"><span class="dot">.</span>org <small>$8.99/yr</small></div>
+      <div class="domain"><span class="dot">.</span>gov <small>$8.99/yr</small></div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES ===== -->
+  <section class="services">
+    <div class="container services__grid">
+      <div class="services__intro">
+        <span class="label">Our Services</span>
+        <h2 class="h2-big">Donec sollicitudin molestie malesuada. Lorem ipsum dolor sit amet, consect adipiscing amet sit dolor</h2>
+        <a href="#" class="btn btn--blue">All Services</a>
+      </div>
+
+      <article class="card service s1">
+        <div class="icon-lg">
+          <svg viewBox="0 0 120 110"><g fill="#2a6df4"><rect x="5" y="0" width="90" height="26" rx="5"/><rect x="5" y="30" width="90" height="26" rx="5" fill="#2459d6"/><rect x="5" y="60" width="90" height="26" rx="5" fill="#1d44b5"/></g><g fill="#fff"><circle cx="20" cy="13" r="4"/><circle cx="20" cy="43" r="4"/><circle cx="20" cy="73" r="4"/><rect x="50" y="11" width="35" height="4" rx="2"/><rect x="50" y="41" width="35" height="4" rx="2"/></g><path d="M78 40 l24 8 v18 c0 14 -10 22 -24 28 c-14 -6 -24 -14 -24 -28 v-18z" fill="#ffb62e" stroke="#ff9a00" stroke-width="3"/><path d="M40 100 h75" stroke="#ff9a00" stroke-width="3"/><circle cx="78" cy="100" r="4" fill="#fff" stroke="#ff9a00" stroke-width="3"/></svg>
+        </div>
+        <span class="line"></span>
+        <h3>Safe &amp; Secure</h3>
+        <p>Your content goes here. Edit or remove this text inline or in the module Content settings. You can also style every aspect of this content in the module Design settings and even apply custom CSS to this text in the module Advanced settings.</p>
+        <a href="#" class="link">Click Here <i>➜</i></a>
+      </article>
+
+      <article class="card service s2">
+        <div class="icon-lg">
+          <svg viewBox="0 0 120 110"><g fill="#2a6df4"><rect x="0" y="25" width="95" height="24" rx="12"/><rect x="0" y="53" width="95" height="24" rx="12" fill="#2459d6"/><rect x="0" y="81" width="95" height="24" rx="12" fill="#1d44b5"/></g><g fill="#fff"><circle cx="16" cy="37" r="4"/><circle cx="16" cy="65" r="4"/><circle cx="16" cy="93" r="4"/><rect x="45" y="35" width="35" height="4" rx="2"/><rect x="45" y="63" width="35" height="4" rx="2"/><rect x="45" y="91" width="35" height="4" rx="2"/></g><path d="M100 0 l22 24 h-12 v40 h-20 v-40 h-12z" fill="#ffb62e"/></svg>
+        </div>
+        <span class="line"></span>
+        <h3>Uptime Guarantee</h3>
+        <p>Your content goes here. Edit or remove this text inline or in the module Content settings. You can also style every aspect of this content in the module Design settings and even apply custom CSS to this text in the module Advanced settings.</p>
+        <a href="#" class="link">Click Here <i>➜</i></a>
+      </article>
+
+      <article class="card service s3">
+        <div class="icon-lg">
+          <svg viewBox="0 0 120 120"><g fill="#2a6df4"><rect x="0" y="0" width="60" height="16" rx="3"/><rect x="0" y="19" width="60" height="16" rx="3"/><rect x="0" y="38" width="60" height="16" rx="3"/><rect x="60" y="60" width="60" height="16" rx="3" fill="#1d44b5"/><rect x="60" y="79" width="60" height="16" rx="3" fill="#1d44b5"/><rect x="60" y="98" width="60" height="16" rx="3" fill="#1d44b5"/></g><path d="M60 25 h32 v32 M30 54 v40 h30" stroke="#ffc34d" stroke-width="2" stroke-dasharray="5 4" fill="none"/></svg>
+        </div>
+        <span class="line"></span>
+        <h3>Secure Backups</h3>
+        <p>Your content goes here. Edit or remove this text inline or in the module Content settings. You can also style every aspect of this content in the module Design settings and even apply custom CSS to this text in the module Advanced settings.</p>
+        <a href="#" class="link">Click Here <i>➜</i></a>
+      </article>
+
+      <article class="card service s4">
+        <div class="icon-lg">
+          <svg viewBox="0 0 120 130"><g stroke="#ffd36b" stroke-width="4" stroke-linecap="round"><path d="M60 4 v10"/><path d="M14 60 h-10"/><path d="M106 60 h10"/><path d="M26 22 l7 7"/><path d="M94 22 l-7 7"/></g><path d="M60 20 c24 0 38 18 38 38 c0 16 -10 24 -14 34 h-48 c-4 -10 -14 -18 -14 -34 c0 -20 14 -38 38 -38z" fill="#ffd970"/><rect x="38" y="92" width="44" height="14" fill="#ffb62e"/><path d="M40 106 h40 c0 12 -10 18 -20 18 s-20 -6 -20 -18z" fill="#ff9a00"/><rect x="56" y="42" width="8" height="30" rx="4" fill="#ff9a00"/><circle cx="60" cy="82" r="5" fill="#ff9a00"/></svg>
+        </div>
+        <span class="line"></span>
+        <h3>Dedicated Support</h3>
+        <p>Your content goes here. Edit or remove this text inline or in the module Content settings. You can also style every aspect of this content in the module Design settings and even apply custom CSS to this text in the module Advanced settings.</p>
+        <a href="#" class="link">Click Here <i>➜</i></a>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== FEATURES ===== -->
+  <section class="features">
+    <div class="container split">
+      <div class="split__text">
+        <span class="label">Our Features</span>
+        <h2>Enjoy Preconfigured Setups or Full Control</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla pulvinar libero eget enim imperdiet, et finibus tortor tristique. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris dignissim viverra mauris non laoreet.</p>
+      </div>
+      <div class="split__img">
+        <svg viewBox="0 0 640 380" xmlns="http://www.w3.org/2000/svg">
+          <defs><linearGradient id="fb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a7bff"/><stop offset="1" stop-color="#1b3fbf"/></linearGradient></defs>
+          <path d="M0 380 V80 h360 c40 -80 260 -80 270 60 v240z" fill="url(#fb)"/>
+          <g id="rk"><rect x="60" y="95" width="160" height="40" rx="6" fill="#4a7cf5"/><rect x="75" y="108" width="80" height="5" fill="#fff"/><rect x="75" y="118" width="80" height="5" fill="#fff"/><circle cx="170" cy="115" r="3" fill="#9fd4ff"/></g>
+          <use href="#rk" y="50"/><use href="#rk" y="100"/><use href="#rk" y="150"/><use href="#rk" y="200"/>
+          <use href="#rk" x="320"/><use href="#rk" x="320" y="50"/><use href="#rk" x="320" y="100"/><use href="#rk" x="320" y="150"/>
+          <path d="M130 70 V60 h270 v10" stroke="#5ef0ff" stroke-width="3" fill="none"/>
+          <path d="M210 70 c0 -40 50 -60 80 -40 c20 -30 80 -20 80 20 c30 0 30 40 0 45 h-150 c-30 0 -30 -25 -10 -25z" fill="#cfe6ff"/>
+          <path d="M295 95 v50" stroke="#5ef0ff" stroke-width="3"/>
+          <rect x="175" y="145" width="245" height="160" rx="8" fill="#163a8f"/>
+          <rect x="187" y="157" width="221" height="134" fill="#45d0e0"/>
+          <rect x="235" y="180" width="140" height="90" fill="#2659e0"/>
+          <rect x="225" y="172" width="110" height="20" fill="#ffc34d"/>
+          <rect x="300" y="215" width="30" height="14" fill="#bfe0ff"/>
+          <rect x="285" y="305" width="25" height="25" fill="#163a8f"/>
+          <rect x="140" y="330" width="500" height="50" fill="#3c8bff"/>
+          <path d="M520 380 c-10 -100 10 -170 50 -190 c40 -10 60 40 60 110 v80z" fill="#2433a8"/>
+          <circle cx="565" cy="150" r="40" fill="#3d7bff"/>
+          <path d="M530 130 c0 -40 70 -50 80 -10 c-20 -10 -30 0 -40 20 c-10 -10 -30 -10 -40 -10z" fill="#2a2f5c"/>
+          <path d="M540 260 l-80 50 l10 20 l90 -30z" fill="#3d7bff"/>
+        </svg>
+      </div>
+    </div>
+
+    <div class="container">
+      <hr class="divider">
+      <div class="mini-grid">
+        <div class="mini"><svg viewBox="0 0 60 60"><path d="M10 30 c-10 0 -10 -16 2 -16 c2 -12 22 -12 24 0 c10 -2 14 14 2 16z" fill="#bfe0ff"/><rect x="26" y="20" width="22" height="38" rx="3" fill="#1d44b5"/><rect x="29" y="24" width="16" height="28" fill="#b8c6ff"/><path d="M14 30 v14 h12" stroke="#ffb62e" stroke-dasharray="3 3" fill="none"/></svg><p>Mauris dignissim viverra mauris non laoreet. Curabitur ac consectetur</p></div>
+        <div class="mini"><svg viewBox="0 0 60 60"><rect x="2" y="12" width="52" height="38" rx="3" fill="#2a6df4"/><path d="M2 12 h20 l4 6 h28 v6 h-52z" fill="#1d44b5"/><path d="M40 0 l12 12 h-7 v12 h-10 v-12 h-7z" fill="#ffb62e"/><path d="M28 50 v6 M14 58 h28" stroke="#2a6df4" stroke-width="3"/></svg><p>Mauris dignissim viverra mauris non laoreet. Curabitur ac consectetur</p></div>
+        <div class="mini"><svg viewBox="0 0 60 60"><rect x="2" y="2" width="22" height="56" rx="2" fill="#1d44b5"/><rect x="6" y="8" width="14" height="3" fill="#fff"/><rect x="6" y="14" width="14" height="3" fill="#fff"/><circle cx="13" cy="30" r="3" fill="none" stroke="#fff"/><rect x="24" y="44" width="34" height="12" rx="2" fill="#2a6df4"/><path d="M30 44 v-24 h20 v24" stroke="#ffb62e" stroke-dasharray="3 3" fill="none"/></svg><p>Mauris dignissim viverra mauris non laoreet. Curabitur ac consectetur</p></div>
+        <div class="mini"><svg viewBox="0 0 60 60"><g fill="#2a6df4"><rect x="2" y="6" width="50" height="14" rx="3"/><rect x="2" y="23" width="50" height="14" rx="3"/><rect x="2" y="40" width="50" height="14" rx="3"/></g><g fill="#fff"><circle cx="10" cy="13" r="2"/><circle cx="10" cy="30" r="2"/><circle cx="10" cy="47" r="2"/><rect x="22" y="12" width="22" height="2"/></g><rect x="38" y="38" width="20" height="18" rx="2" fill="#7ec4ff"/><path d="M42 38 v-6 a6 6 0 0 1 12 0 v6" stroke="#7ec4ff" stroke-width="3" fill="none"/></svg><p>Mauris dignissim viverra mauris non laoreet. Curabitur ac consectetur</p></div>
+        <div class="mini"><svg viewBox="0 0 60 60"><rect x="2" y="2" width="56" height="56" rx="2" fill="#dbe9ff"/><rect x="2" y="2" width="56" height="8" fill="#2a6df4"/><g fill="#1d44b5"><rect x="12" y="36" width="6" height="16"/><rect x="22" y="28" width="6" height="24"/><rect x="32" y="20" width="6" height="32"/><rect x="42" y="30" width="6" height="22"/></g><circle cx="34" cy="30" r="12" fill="none" stroke="#7ec4ff" stroke-width="3"/></svg><p>Mauris dignissim viverra mauris non laoreet. Curabitur ac consectetur</p></div>
+        <div class="mini"><svg viewBox="0 0 60 60"><path d="M10 32 c-10 0 -10 -16 2 -16 c2 -14 26 -14 28 0 c12 -2 14 16 2 16z" fill="#bfe0ff"/><path d="M26 26 h22 l10 10 v22 h-32z" fill="#1d44b5"/><g fill="#fff"><rect x="32" y="40" width="18" height="2"/><rect x="32" y="46" width="18" height="2"/></g><path d="M18 58 v-20 l-5 5 M18 38 l5 5" stroke="#ffb62e" stroke-width="3" fill="none"/></svg><p>Mauris dignissim viverra mauris non laoreet. Curabitur ac consectetur</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRICING ===== -->
+  <section class="pricing">
+    <div class="container">
+      <div class="center-head">
+        <span class="label">Pricing</span>
+        <h2>Web Hosting Plans &amp; Pricing</h2>
+      </div>
+      <div class="plans">
+        <div class="card plan plan--orange">
+          <div class="plan__head">
+            <h4>Shared Hosting</h4>
+            <div class="price"><sup>$</sup>3.99<span>/month</span></div>
+          </div>
+          <ul>
+            <li>25000 visits per month</li>
+            <li>1 Site</li>
+            <li>50GB Storage</li>
+            <li>256 GB Bandwidth/mo</li>
+            <li class="off">24/7 Support</li>
+            <li class="off">Unlimited Email Addresses</li>
+          </ul>
+          <a href="#" class="btn btn--soft">Get Started</a>
+        </div>
+        <div class="card plan plan--blue">
+          <div class="plan__head">
+            <h4>Pro Plan</h4>
+            <div class="price"><sup>$</sup>12.99<span>/month</span></div>
+          </div>
+          <ul>
+            <li>25000 visits per month</li>
+            <li>1 Site</li>
+            <li>50GB Storage</li>
+            <li>256 GB Bandwidth/mo</li>
+            <li>24/7 Support</li>
+            <li class="off">Unlimited Email Addresses</li>
+          </ul>
+          <a href="#" class="btn btn--blue">Get Started</a>
+        </div>
+        <div class="card plan plan--green">
+          <div class="plan__head">
+            <h4>Private Hosting</h4>
+            <div class="price"><sup>$</sup>29.99<span>/month</span></div>
+          </div>
+          <ul>
+            <li>25000 visits per month</li>
+            <li>1 Site</li>
+            <li>50GB Storage</li>
+            <li>256 GB Bandwidth/mo</li>
+            <li>24/7 Support</li>
+            <li>Unlimited Email Addresses</li>
+          </ul>
+          <a href="#" class="btn btn--soft">Get Started</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FILE MANAGEMENT ===== -->
+  <section class="files">
+    <div class="container split">
+      <div class="split__text">
+        <span class="label">File Management</span>
+        <h2>Safe and Secure Web Hosting &amp; Backups</h2>
+        <div class="blurb">
+          <svg viewBox="0 0 50 50"><path d="M8 22 c-8 0 -8 -12 2 -12 c2 -10 20 -10 22 0 c8 -2 10 12 2 12z" fill="#bfe0ff"/><rect x="2" y="26" width="46" height="14" rx="3" fill="#2a6df4"/><circle cx="10" cy="33" r="2" fill="#7ef0b0"/><circle cx="17" cy="33" r="2" fill="#7ef0b0"/></svg>
+          <div><h5>Mauris dignissim vive</h5><p>Donec sollicitudin molestie malesuada. Vivamus magna justo, lacinia eget consectetur sed, convallis at tellus. Vivamus magna</p></div>
+        </div>
+        <div class="blurb">
+          <svg viewBox="0 0 50 50"><g fill="#2a6df4"><rect x="6" y="2" width="38" height="11" rx="2"/><rect x="6" y="15" width="38" height="11" rx="2"/><rect x="6" y="28" width="38" height="11" rx="2"/></g><g fill="#fff"><rect x="12" y="6" width="20" height="2"/><rect x="12" y="19" width="20" height="2"/><rect x="12" y="32" width="20" height="2"/></g><path d="M2 46 h46 M25 39 v7" stroke="#ff9a00" stroke-width="2"/></svg>
+          <div><h5>Mauris dignissim vive</h5><p>Donec sollicitudin molestie malesuada. Vivamus magna justo, lacinia eget consectetur sed, convallis at tellus. Vivamus magna</p></div>
+        </div>
+        <div class="blurb">
+          <svg viewBox="0 0 50 50"><rect x="2" y="2" width="46" height="38" rx="2" fill="#2a6df4"/><rect x="6" y="10" width="38" height="26" fill="#dbe9ff"/><circle cx="24" cy="22" r="8" fill="none" stroke="#1d44b5" stroke-width="3"/><path d="M28 28 l6 14" stroke="#ff9a00" stroke-width="4" stroke-linecap="round"/></svg>
+          <div><h5>Mauris dignissim vive</h5><p>Donec sollicitudin molestie malesuada. Vivamus magna justo, lacinia eget consectetur sed, convallis at tellus. Vivamus magna</p></div>
+        </div>
+      </div>
+      <div class="split__img">
+        <svg viewBox="0 0 640 540" xmlns="http://www.w3.org/2000/svg">
+          <defs><linearGradient id="mb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a7bff"/><stop offset="1" stop-color="#2433a8"/></linearGradient></defs>
+          <path d="M0 0 c60 0 100 20 120 60 h330 v480 h-450z" fill="url(#mb)"/>
+          <g id="fr"><rect x="180" y="120" width="250" height="70" rx="6" fill="#4b5bd9"/><rect x="200" y="140" width="15" height="6" fill="#8b95ff"/><rect x="225" y="140" width="15" height="6" fill="#8b95ff"/><circle cx="340" cy="145" r="4" fill="#3ee08a"/><circle cx="360" cy="145" r="4" fill="#3ee08a"/></g>
+          <use href="#fr" y="80"/><use href="#fr" y="160"/><use href="#fr" y="240"/><use href="#fr" y="320"/>
+          <path d="M240 60 h90 v40 M450 200 h100 v60" stroke="#5ef0ff" stroke-width="3" fill="none"/>
+          <path d="M40 160 c-40 0 -40 -70 10 -70 c10 -70 120 -70 140 -10 c50 -10 80 70 20 80z" fill="#cfe6ff"/>
+          <path d="M90 170 v160 M110 170 v160" stroke="#cfe6ff" stroke-width="4" stroke-dasharray="12 10"/>
+          <rect x="20" y="330" width="150" height="200" rx="10" fill="#163a8f"/>
+          <rect x="30" y="345" width="130" height="175" fill="#e8f3ff"/>
+          <rect x="60" y="390" width="80" height="100" fill="#fff" stroke="#cfe0f7"/>
+          <rect x="285" y="265" width="355" height="240" rx="10" fill="#2659e0"/>
+          <rect x="297" y="277" width="331" height="200" fill="#5fd8ea"/>
+          <path d="M420 540 l15 -35 h50 l15 35z" fill="#cfe6ff"/>
+          <path d="M370 330 h50 l10 12 h100 l-10 110 h-150z" fill="#ffb62e"/>
+          <path d="M370 350 h160 l-10 102 h-150z" fill="#ffc34d"/>
+          <g fill="#fff" stroke="#d7e6f8"><rect x="140" y="270" width="70" height="90"/><rect x="265" y="200" width="70" height="90"/><rect x="380" y="220" width="70" height="90"/></g>
+          <g fill="#a9c6ef"><rect x="150" y="290" width="40" height="4"/><rect x="150" y="300" width="40" height="4"/><rect x="275" y="220" width="40" height="4"/><rect x="275" y="230" width="40" height="4"/><rect x="390" y="240" width="40" height="4"/><rect x="390" y="250" width="40" height="4"/></g>
+        </svg>
+        <a href="#" class="btn btn--blue">Learn More</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA ORANGE ===== -->
+  <section class="cta cta--orange">
+    <svg class="wave wave--top" viewBox="0 0 1440 220" preserveAspectRatio="none">
+      <path d="M0 0 H1440 V160 C1300 170 1200 220 1050 190 C900 160 800 40 600 60 C420 80 300 150 0 120 Z" fill="#fff8ec"/>
+      <path d="M0 0 H1440 V140 C1300 150 1200 200 1050 170 C900 140 800 20 600 40 C420 60 300 130 0 100 Z" fill="#fff"/>
+    </svg>
+    <div class="container cta__inner">
+      <h2>Talk With an Expert to Get Started Today!</h2>
+      <p>Quisque velit nisi, pretium ut lacinia in, elementum id enim. Cras ultricies ligula sed magna dictum porta. Curabitur arcu erat, accumsan id imperdiet et, porttitor at sem. Cras ultricies ligula sed magna dictum porta.</p>
+      <a href="#" class="btn btn--dark">Live Chat</a>
+    </div>
+    <svg class="wave wave--bottom" viewBox="0 0 1440 80" preserveAspectRatio="none">
+      <path d="M0 50 C300 10 500 70 760 60 C1000 50 1200 20 1440 50 V80 H0Z" fill="#fff"/>
+    </svg>
+  </section>
+
+  <!-- ===== ONE CLICK ===== -->
+  <section class="oneclick">
+    <div class="container split split--reverse">
+      <div class="split__img">
+        <svg viewBox="0 -40 640 720" xmlns="http://www.w3.org/2000/svg">
+          <defs><linearGradient id="ob" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a7bff"/><stop offset="1" stop-color="#2433a8"/></linearGradient></defs>
+          <path d="M0 680 V560 c0 -120 120 -160 200 -200 c60 -30 80 -100 120 -140 h320 v460z" fill="url(#ob)"/>
+          <rect x="290" y="155" width="350" height="525" rx="16" fill="#2a6df4"/>
+          <g id="ou"><rect x="305" y="175" width="320" height="70" rx="8" fill="#4b5bd9"/><rect x="330" y="200" width="140" height="7" fill="#e8f0ff"/><rect x="330" y="215" width="140" height="7" fill="#e8f0ff"/><circle cx="500" cy="200" r="4" fill="#3a46b9"/><circle cx="500" cy="220" r="5" fill="#5ef0ff"/><g fill="#26309a"><rect x="530" y="195" width="8" height="40"/><rect x="548" y="195" width="8" height="40"/><rect x="566" y="195" width="8" height="40"/></g></g>
+          <use href="#ou" y="80"/><use href="#ou" y="160"/><use href="#ou" y="240"/><use href="#ou" y="320"/><use href="#ou" y="400"/>
+          <path d="M340 90 c-50 0 -50 -70 10 -70 c10 -50 130 -50 140 0 c60 -5 70 80 10 80 z" fill="#cfe6ff"/>
+          <path d="M310 110 h-190 v200 M420 110 v45" stroke="#5ef0ff" stroke-width="4" fill="none"/>
+          <path d="M110 200 l10 10 l10 -10 M110 230 l10 10 l10 -10 M110 260 l10 10 l10 -10" stroke="#5ef0ff" stroke-width="3" fill="none"/>
+          <rect x="70" y="400" width="300" height="250" rx="10" fill="#cfe6ff"/>
+          <rect x="85" y="415" width="270" height="215" fill="#7cc6ff"/>
+          <rect x="105" y="440" width="150" height="110" fill="#e8f3ff"/>
+          <rect x="120" y="460" width="110" height="60" fill="#2659e0"/>
+          <rect x="260" y="490" width="80" height="120" fill="#fff"/>
+          <rect x="50" y="650" width="340" height="20" rx="4" fill="#cfe6ff"/>
+          <path d="M200 370 h60 v140 h45 l-75 90 l-75 -90 h45z" fill="#ffb62e"/>
+        </svg>
+      </div>
+      <div class="split__text">
+        <span class="label">Easy Setup</span>
+        <h2>One Click Installs</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla pulvinar libero eget enim imperdiet, et finibus tortor tristique. Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        <ul class="checklist">
+          <li>Mauris dignissim viverra mauris non laoreet.</li>
+          <li>Ut sem odio, rutrum vestibulum nibh et</li>
+          <li>Vestibulum ante ipsum primis in faucibus orci</li>
+          <li>Mauris dignissim viverra mauris non laoreet.</li>
+        </ul>
+        <a href="#" class="btn btn--blue">Click Here</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="testimonials">
+    <div class="container">
+      <div class="center-head">
+        <span class="label">What They're Saying</span>
+        <h2>Customer Testimonials</h2>
+      </div>
+      <div class="t-grid">
+        <div class="card testi">
+          <div class="avatar" style="--c1:#7fb3e6;--c2:#2b4a73">JS</div>
+          <p>Your content goes here. Edit or remove this text inline or in the module Content settings. You can also style every aspect of this content in the module Design settings and even apply custom CSS to this text in the module Advanced settings.</p>
+          <strong>Jane Smith</strong>
+          <span>Dev Lead, Divi Corner</span>
+        </div>
+        <div class="card testi">
+          <div class="avatar" style="--c1:#ffb37a;--c2:#d9572b">DG</div>
+          <p>Your content goes here. Edit or remove this text inline or in the module Content settings. You can also style every aspect of this content in the module Design settings and even apply custom CSS to this text in the module Advanced settings.</p>
+          <strong>Dan Greene</strong>
+          <span>IT Director, Monarch Inc.</span>
+        </div>
+        <div class="card testi">
+          <div class="avatar" style="--c1:#8be0b5;--c2:#1f9a64">JD</div>
+          <p>Your content goes here. Edit or remove this text inline or in the module Content settings. You can also style every aspect of this content in the module Design settings and even apply custom CSS to this text in the module Advanced settings.</p>
+          <strong>John Doe</strong>
+          <span>CEO, Extra Space</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GUARANTEE ===== -->
+  <section class="guarantee">
+    <div class="container">
+      <h2 class="center">Satisfaction Guaranteed</h2>
+      <div class="g-grid">
+        <div class="g-card g-card--blue">
+          <h3>24/7 Award Winning Support</h3>
+          <p>Donec rutrum congue leo eget malesuada. Nulla porttitor accumsan tincidunt. Nulla quis lorem ut libero malesuada feugiat. Donec sollicitudin molestie malesuada.</p>
+          <a href="#" class="btn btn--dark">Contact Us</a>
+        </div>
+        <div class="g-card g-card--orange">
+          <h3>30 Day Money Back Guarantee</h3>
+          <p>Donec rutrum congue leo eget malesuada. Nulla porttitor accumsan tincidunt. Nulla quis lorem ut libero malesuada feugiat. Donec sollicitudin molestie malesuada.</p>
+          <a href="#" class="btn btn--dark">Learn More</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FINAL CTA ===== -->
+  <section class="cta cta--blue">
+    <svg class="wave wave--top" viewBox="0 0 1440 300" preserveAspectRatio="none">
+      <path d="M0 0 H560 C480 140 400 260 300 250 C200 240 120 140 0 120 Z" fill="#fff"/>
+      <path d="M1100 0 H1440 V180 C1340 200 1260 240 1180 240 C1120 240 1100 200 1100 140 Z" fill="#fff"/>
+      <path d="M0 120 C120 140 200 240 300 250 C400 260 480 140 560 0 H600 C500 170 420 290 300 290 C180 290 120 190 0 170Z" fill="#2f74ff" opacity=".6"/>
+    </svg>
+    <div class="container cta__inner">
+      <h2>30 Days of Free Hosting</h2>
+      <p>Donec sollicitudin molestie malesuada. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia</p>
+      <a href="#" class="btn btn--dark">Learn How</a>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>Designed by <b>Elegant Themes</b> | Powered by <b>WordPress</b></p>
+      <div class="social">
+        <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8V6c0-.8.4-1 1-1h2V1h-3c-3 0-4 2-4 4.5V8H7v4h3v11h4V12h3l.5-4z"/></svg></a>
+        <a href="#" aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.8 2h3.3l-7.2 8.3L22.4 22h-6.6l-5.2-6.8L4.6 22H1.3l7.7-8.8L1 2h6.8l4.7 6.2zm-1.2 18h1.8L6.6 3.9H4.6z"/></svg></a>
+        <a href="#" aria-label="RSS"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="4" cy="20" r="3"/><path d="M1 9v4a10 10 0 0 1 10 10h4A14 14 0 0 0 1 9zm0-8v4a18 18 0 0 1 18 18h4A22 22 0 0 0 1 1z"/></svg></a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
